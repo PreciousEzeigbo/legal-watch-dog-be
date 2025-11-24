@@ -21,6 +21,8 @@ from app.api.core.middleware.rate_limiter import RateLimitMiddleware
 from app.api.db.database import Base, engine
 from app.api.utils.response_payloads import success_response
 
+import utils.transport
+import utils.session
 setup_logging()
 
 
